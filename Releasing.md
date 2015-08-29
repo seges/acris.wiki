@@ -16,7 +16,7 @@ There are two ways:
 
 Download Sonatype into your PC. For every downloaded certificate execute following guide below. Name the certificate file e.g. **sonatype.pem**.
 
-![http://acris.googlecode.com/svn/wiki/images/certificateExportGuide.png](http://acris.googlecode.com/svn/wiki/images/certificateExportGuide.png)
+![https://github.com/seges/acris/wiki/images/certificateExportGuide.png](https://github.com/seges/acris/wiki/images/certificateExportGuide.png)
 
 ## Step 2 ##
 
